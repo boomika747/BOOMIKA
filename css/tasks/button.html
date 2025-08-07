@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height:100svh;
+        }
+        .c{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 50px;
+            width: 100px;
+            border: 1px solid black;
+            position: relative;
+            color: purple;
+            /* border-radius: 50%; */
+            font-size: 20px;
+            font-weight: bold;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .c::before{
+           position:absolute;
+           content:"";
+           height: 50px;
+           width: 100px;
+           background-image: linear-gradient(to right,green,yellow);
+           transform: translateX(-100px) skew(60deg);
+           z-index: -1;
+           transition: transform 1s linear;
+        }
+        .c::after{
+           position:absolute;
+           content:"";
+           height: 50px;
+           width: 100px;
+           background-image: linear-gradient(to left,lightpink,skyblue);
+           transform: translateX(100px) skew(60deg);
+           z-index: -1;
+           transition: transform 1s linear;
+        }
+        .c:hover::before
+        {
+           transform: translateX(0px); 
+        }
+         .c:hover::after
+        {
+           transform: translateX(0px); 
+        }
+            .c2{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height: 50px;
+            width: 100px;
+            border: 1px solid black;
+            position: relative;
+            font-size: 20px;
+            font-weight: bold;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .c2::after{
+           position:absolute;
+           content:"";
+           height: 50px;
+           width: 100px;
+           background-image: linear-gradient(to left top, red,orange,yellow,skyblue,purple);
+           transform: translateX(120px) skew(60deg);
+           z-index:-1;
+           transition: transform 1s linear;
+        }
+         .c2:hover::after
+        {
+           transform: translatey(0px); 
+        }
+        .r{
+            position: absolute;
+            right:-5px;
+            bottom:-5px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="c">sign up</div>
+    <div class="c2">
+        <div class="r">🌈</div>
+    </div>
+</body>
+</html>

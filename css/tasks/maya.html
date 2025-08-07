@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maya - Technical Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 24px;
+      color: #1a73e8;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn-login {
+      background-color: #1a73e8;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 5px;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      background: #f1f7fe;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    .hero-text h6 {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .hero-text h2 {
+      font-size: 32px;
+      margin: 20px 0;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+    }
+
+    .hero-img {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    .hero-img img {
+      max-width: 100%;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 40px 20px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .stats div {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+    }
+
+    .categories ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .categories li {
+      background: #e7f0ff;
+      padding: 10px 20px;
+      border-radius: 20px;
+    }
+
+    .courses {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .course-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      width: 260px;
+    }
+
+    .course-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .testimonials, .partners {
+      background: #f9f9f9;
+    }
+
+    .partner-logos img {
+      max-width: 120px;
+      margin: 10px;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Technical Hub</div>
+    <nav>
+      <ul>
+        <li><a href="#">My Maya</a></li>
+        <li><a href="#">Owl Code</a></li>
+        <li><a href="#">Apt Logic</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h6>Since 2016</h6>
+      <h2>Unlock new horizons and enhance your expertise</h2>
+      <p>Dive into a treasure trove of resources, tutorials, and certified courses to power up your tech journey!</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://cdn.pixabay.com/photo/2016/11/21/12/59/robot-1846656_1280.png" alt="Learning Illustration" />
+    </div>
+  </section>
+
+  <section class="stats">
+    <div>60+ Tech Coaches</div>
+    <div>100+ Courses</div>
+    <div>30,000+ Trainees</div>
+  </section>
+
+  <section class="section categories">
+    <h2>Top Categories</h2>
+    <ul>
+      <li>Technology Training</li>
+      <li>Coding</li>
+      <li>Communication</li>
+      <li>Drive Ready</li>
+      <li>Practice Tests</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Pick A Course To Get Started</h2>
+    <div class="courses">
+      <div class="course-card">
+        <img src="https://via.placeholder.com/260x140?text=AWS+Course" alt="AWS">
+        <h4>AWS Development</h4>
+        <p>4 Weeks · 13 Modules · 200+ hours</p>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/260x140?text=AI+Course" alt="AI">
+        <h4>AI & ML</h4>
+        <p>6 Weeks · 16 Modules · 300+ hours</p>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/260x140?text=Flutter+Course" alt="Flutter">
+        <h4>Flutter Mobile Apps</h4>
+        <p>5 Weeks · 14 Modules · 250+ hours</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section testimonials">
+    <h2>What our trainees say</h2>
+    <p>"The Drive Ready program transformed my confidence and coding skills!"</p>
+    <p>- Rami Reddy</p>
+  </section>
+
+  <section class="section partners">
+    <h2>Our Partners</h2>
+    <div class="partner-logos">
+      <img src="https://via.placeholder.com/120x60?text=Pega" alt="Pega">
+      <img src="https://via.placeholder.com/120x60?text=CompTIA" alt="CompTIA">
+      <img src="https://via.placeholder.com/120x60?text=AWS" alt="AWS">
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact: support@technicalhub.io | +91 83 43 81 81 81</p>
+    <p>&copy; 2025 Technical Hub. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

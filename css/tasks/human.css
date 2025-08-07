@@ -1,0 +1,439 @@
+.head1{
+    width:100px;
+    height:100px;
+    border-radius: 50%;
+    background-color:rgb(17, 17, 16);
+    border:2px solid rgb(8, 8, 8);
+    left:500px;
+    top:100px;
+    position: relative;
+    z-index:2;
+}
+ .hair{
+    width:100px;
+    height:100px;
+    border-radius: 50%;
+    background-color:#f0bd83;
+    left:0px;
+    border:2px solid rgb(0, 0, 0);
+    top: 15px;
+    position: absolute;
+    z-index: 1; 
+ }
+ .ear_left{
+    position: absolute;
+    width:9px;
+    height: 17px;
+    background-color: #f0bd83;
+    border:2px solid black;
+    border-radius:50% ;
+    top:60px;
+    left:-9px;
+    z-index: 2;
+ }
+ .ear_right{
+    position: absolute;
+    width:9px;
+    height: 17px;
+    background-color: #f0bd83;
+    border:2px solid black;
+    border-radius:50% ;
+    top:60px;
+    right:-8px;
+    z-index: 2;
+ }
+ .eye_left{
+    width:10px;
+    height:10px;
+    background: black;
+    border-radius:50% ;
+    position: absolute;
+    top: 50px;
+    left:25px;
+    z-index:1;
+ }
+ .eye_right{
+     width:10px;
+    height:10px;
+    background: black;
+    border-radius:50% ;
+    position: absolute;
+    top: 50px;
+    right:25px;
+    z-index:1;
+ }
+  .eye_left1{
+    width:20px;
+    height:20px;
+    background: rgba(228, 229, 243, 0.411);
+    border-radius:50% ;
+    position: absolute;
+    border:2px solid black;
+    top: 40px;
+    left:15px;
+    z-index:2;
+ }
+  .eye_right1{
+    width:20px;
+    height:20px;
+    background: rgba(228, 229, 243, 0.411);
+    border-radius:50% ;
+    position: absolute;
+    border:2px solid black;
+    top: 40px;
+    left:55px;
+    z-index:2;
+ }
+ .nose{
+    width:10px;
+    height:5px;
+    background-color: black;
+    border-radius:25% ;
+    position: absolute;
+    top:65px;
+    left:42px;
+    z-index:1;
+ }
+ .mouth{
+    width:40px;
+    height:20px;
+    border:3px solid black;
+    border-top: none;
+    border-radius: 0 0 40px 40px ;
+    position:absolute;
+    top:70px;
+    left:26px;
+    z-index:2;
+
+ }
+ .neck{
+    width:30px;
+    height:45px;
+    background-color: #f0bd83;
+    position: absolute;
+    border-radius: 5%;
+    top: 220px;
+    left:545px;
+ }
+ .shirt{
+    width:110px;
+    height:175px;
+    background-color: blueviolet;
+    border-radius: 9%;
+    top:250px;
+    position: absolute;
+    left:500px;
+    border:2px solid black;
+    z-index:2;
+ }
+ .hand_left{
+    width:60px;
+    height:20px;
+    background-color: peachpuff;
+    position:absolute;
+    border:2px solid black;
+    top:20px;
+    left:-60px;
+    margin: auto;
+    transform: rotate(-30deg);
+ }
+ 
+ .finger_1{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(-120deg);
+    top:30px;
+    left:-71px;
+    z-index:2;
+
+ }
+ .finger_2{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(-120deg);
+    top:37px;
+    left:-69px;
+    z-index:2;
+
+ }
+ .finger_3{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(-120deg);
+    top:42px;
+    left:-64px;
+    bottom:510px;
+    z-index:2;
+
+ }
+ .finger_4{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(-120deg);
+    top:51px;
+    left:-65px;
+    z-index:2;
+ }
+ .finger_thumb{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(-180deg);
+    top:50px;
+    left:-51px;
+    z-index:2;
+ }
+ .hand_right{
+    width:60px;
+    height:20px;
+    background-color: peachpuff;
+    position:absolute;
+    border:2px solid black;
+    top:20px;
+    right:-60px;
+    margin: auto;
+    transform: rotate(30deg);
+ }
+ .finger1{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(120deg);
+    top:30px;
+    left:165px;
+    z-index:2;
+
+ }
+ .finger2{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(120deg);
+    top:37px;
+    left:165px;
+    z-index:2;
+
+ }
+ .finger3{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(120deg);
+    top:40px;
+    left:160px;
+    z-index:2;
+
+ }
+ .finger4{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(120deg);
+    top:46px;
+    left:155px;
+    z-index:2;
+ }
+ .finger_thumb2{
+    width:4px;
+    height:20px;
+    background-color: #f0bd83;
+    position:absolute;
+    padding:2px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:space-between;
+    transform: rotate(180deg);
+    top:50px;
+    left:145px;
+    z-index:2;
+ }
+
+.shirt {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: #a662e9;
+  margin: auto;
+  top:250px;
+  left:510px;
+  z-index:1;
+}
+
+.pocket {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #e75cff92;
+  border-radius: 25%;
+  top: 20px;
+  right: 10px;
+  border-color: black;
+}
+
+.button-line {
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  transform: translateX(-50%);
+}
+
+.button {
+  width: 6px;
+  height: 6px;
+  background: black;
+  border-radius: 50%;
+  margin: 5px auto;
+}
+
+.shorts {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: #2c3e50;
+  margin: auto;
+  border-radius: 10%;
+  top:360px;
+  left:510px;
+  z-index:2;
+}
+
+.short-line {
+  position: absolute;
+  width: 1px;
+  height: 100%;
+  background: white;
+}
+
+.short-line.left {
+  left: 33%;
+}
+
+.short-line.right {
+  right: 33%;
+}
+.belt{
+    width:100px;
+    height:15px;
+    background-color: black ;
+    margin:0 auto;
+    border-radius: 15%;
+    top:350px;
+    left:509px;
+    position:absolute;
+    z-index:1;
+}
+.leg_left{
+    width:29px;
+    height:80px;
+    background-color: #f0bd83;
+    border:2px solid black;
+    border-radius: 15%;
+    z-index: 1;
+    position: absolute;
+    top:455px;
+    left:509px;
+}
+.leg_right{
+    width:29px;
+    height:80px;
+    background-color: #f0bd83;
+    border:2px solid black;
+    border-radius: 15%;
+    z-index: 1;
+    position: absolute;
+    top:455px;
+    left:575px;
+}
+.sock_left{
+    width:29px;
+    height:40px;
+    background-color: antiquewhite;
+    border-radius: 0 0 6px 6px;
+    z-index:2;
+    border:2px solid black;
+    position: absolute;
+    left:509px;
+    top:500px;
+}
+.sock_right{
+    width:29px;
+    height:40px;
+    background-color: antiquewhite;
+    border-radius: 0 0 6px 6px;
+    z-index:2;
+    border:2px solid black;
+    position: absolute;
+    left:575px;
+    top:500px;
+}
+.shoe_left{
+    width:40px;
+    height:25px;
+    position: absolute;
+    background: brown;
+    border-radius:  5px 5px 10px 10px ;
+    z-index: 2;
+    position: absolute;
+    left:505px;
+    top:539px;
+}
+.shoe_right{
+    width:40px;
+    height:25px;
+    position: absolute;
+    background: brown;
+    border-radius:  5px 5px 10px 10px ;
+    z-index: 2;
+    position: absolute;
+    left:570px;
+    top:540px;
+}

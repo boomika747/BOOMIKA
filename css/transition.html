@@ -1,0 +1,51 @@
+<html>
+  <head>
+    <style>
+      body {
+        background-image: url(https://media.istockphoto.com/id/1185199335/vector/straight-empty-road-through-the-countryside-on-city-background-green-hills-blue-sky-meadow.jpg?s=612x612&w=0&k=20&c=fCDrmZ2Jw215-gyCsD4MirJabBK77LIYEa1Dq2yt9h0=);
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+      }
+
+      .car {
+        position: absolute;
+        top: 500px;
+        left: 0;
+        transition: left 3s;
+        z-index: 1;
+      }
+
+      .car:hover {
+        left: 800px;
+      }
+
+      .sun {
+        position: absolute;
+        top: 5px;
+        left: 70px;
+        transition: top 3s, left 3s;
+      }
+
+      .car:hover ~ .sun {
+        top: 800px;
+        left: 900px;
+      }
+      .moon{
+        display: none;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="car">
+      <img style="width:250px;" src="../png-clipart-car-girl-cartoon-characters-illustration-thumbnail-removebg-preview.png">
+    </div>
+    <div class="sun">
+      <img style="width: 250px;" src="../pngtree-cartoon-cute-cute-little-sun-image_1335670-removebg-preview.png"/>
+    </div>
+    <div class="moon">
+      <img style="width: 250px; height:200px;" src="../pngtree-white-cartoon-moon-image_1276985-removebg-preview.png"/>
+    </div>
+  </body>
+</html>

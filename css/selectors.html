@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>slectors</title>
+        <style>
+            /* universal selector */
+            *{
+                margin:10px;
+                padding:px;
+            }
+            /* class selector */
+            .my{
+                /* width: 500px;
+                height: 300px; */
+                border: 2px solid black;
+                color:rgb(12, 12, 12);
+                background-color: rgb(250, 246, 246);
+            }
+            .you{
+                color:red;
+                background-color: aliceblue;
+            }
+            /* group selector */
+            div,h3,h4,.group,#group{
+                color:rgb(238, 16, 53);
+                border: 2px solid black;
+                background-color: rgb(250, 246, 246);
+            }
+
+            /* nested selector */
+            .parent .child span{
+                color:blue;
+                background-color: aliceblue;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- class selctor -->
+         <h1 class="my">class selector
+            <p style="color:blue">height,width,color,background-color</p>
+         </h1>
+         <p class="my">my class selector</p>
+         <p class="you">your class selector</p>
+         <!-- id selector -->
+          <div>g1</div>
+          <h3>g2</h3>
+          <h4 class="group">g3</h4>
+          <div id="group">g4</div>
+         <!-- nested selector -->
+          <div class="parent">
+            <p class="child">
+                <span>nested selector</span>
+            </p>
+          </div>
+    </body>
+</html>

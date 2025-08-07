@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./slide.css"/>
+</head>
+<body>
+    <button onclick="o()">options</button>
+    <div class="options">
+        <div class="span">
+            <span onclick="c()">&times;</span>
+        </div>
+        <div >HOME</div>
+        <div >PROJECTS</div>
+        <div >RESUMES</div>
+        <div >PRESENTATIONS</div>
+    </div>
+    <script>
+        function c(){console.log("hii");
+            document.getElementsByClassName("options")[0].style="left:-200px";
+        }
+        function o(){
+             document.getElementsByClassName("options")[0].style="left:0px";
+        }
+    </script>
+</body>
+</html>

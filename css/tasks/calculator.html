@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-decoration: none;
+        }
+
+        .nav{
+            background-color: pink;
+            padding-left:10px;
+            padding-right: 10px;
+            border:1px solid purple;
+        }
+        .navbar{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        li{
+            display: inline;
+            list-style: none;
+            padding-right: 10px;
+        }
+        .a{
+            display: none;
+        }
+        @media(max-width:500px){
+            .navdiv{
+                display: none;
+            }
+            .a{
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="navbar">
+        <div class="logo">Technical HUb</div>
+        <div class="navdiv">
+            <ul>
+                <li>apt</li>
+                <li>home</li>
+                <li>about</li>
+                <li>drive raedy</li>
+            </ul>
+        </div>
+        <button>login</button>
+        <button class="a">signin</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100svh;
+    perspective: 1000px;
+    background: radial-gradient(white 30%,skyblue)
+}
+.cube{
+    width: 200px;
+    height:200px;
+    border:px solid black;
+    transform-style: preserve-3d;
+    position:relative;
+    animation: my 7s infinite linear;
+    
+}
+@keyframes my {
+    100%{
+        transform: rotateX(360deg) rotatey(360deg);
+    }
+}
+.cube div {
+    border-radius:3px;
+    opacity:10;
+    display: grid;
+    border:1px solid black;
+    grid-template-rows: 1fr 1fr  1fr ;
+    grid-template-columns: 1fr 1fr 1fr ;
+    opacity:0.9;
+}
+.left{
+    width:200px;
+    height:200px;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    position:absolute;
+   transform:rotatey(90deg) translateZ(100px);
+   background-color: yellow;
+}
+.right{
+    width:200px;
+    height:200px;
+    position:absolute;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    background-color: green;
+    transform:rotatey(90deg) translateZ(-100px);
+}
+.top{
+    width:200px;
+    height:200px;
+    position:absolute;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    background-color: white;
+    transform:rotatex(90deg) translateZ(100px);
+}
+.bottom{
+    width:200px;
+    height:200px;
+    position:absolute;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    background-color: orange;
+    transform: rotatex(90deg) translateZ(-100px);
+}
+.front{
+    width:200px;
+    height:200px;
+    position:absolute;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    background-color: blue;
+    transform:translateZ(100px);
+}
+.back{
+    width:200px;
+    height:200px;
+    position:absolute;
+    border:1px solid rgba(152, 152, 152, 0.429);
+    background-color: red;
+    transform:translateZ(-100px)
+}
+
+.c1{
+    background-color: pink;
+}
+    </style>
+</head>
+<body>
+    <h1><marquee direction="right">CUBE</marquee></h1>
+    <div class="gp">
+    <div class="cube">
+        <div class="right">
+            <div class="c1"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+        <div class="left">
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+        <div class="top">
+            <div class="c1"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+        <div class="bottom">
+            <div class="c1"></div>
+            <div class="c2"></div>
+            <div class="c3"></div>
+            <div class="c4"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+        <div class="front">
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+        <div class="back">
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+            <div class="c"></div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

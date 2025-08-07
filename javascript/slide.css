@@ -1,0 +1,50 @@
+body{
+    background-color:rgba(165, 42, 42, 0.626);
+}
+.options{
+    width:200px;
+    height:100svh;
+    background-color: bisque;
+    border:2px solid burlywood;
+    position:absolute;
+    left:0px;
+    top:0px;
+    transition: left 0.5s linear;
+}
+.options div{
+    display: flex;
+    flex-direction: column;
+    padding: 2px;
+    margin: 2px;
+    height:30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    border-bottom: 2px solid burlywood;
+    border-radius: 5px;  
+}
+.options div:hover{
+    cursor: pointer;
+    background-color: burlywood;
+}
+span{
+    font-size: 30px;
+    text-align: right;
+    width: fit-content;
+}
+span:hover{
+    background-color: burlywood;
+    cursor: pointer;
+}
+.span{
+    display: flex;
+    align-items: end;
+}
+button{
+    font-size: 20px;
+    background-color: blanchedalmond;
+    /* border-radius: 5px;
+    margin: 20px; */
+}
+button:hover{
+    background-color: burlywood;
+}

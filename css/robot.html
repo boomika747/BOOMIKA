@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Demo Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 25px;
+      background-color: skyblue;
+    }
+
+    .search-container {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    .search-input {
+      padding: 8px 12px 8px 32px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      width: 200px;
+    }
+
+    .menu-icon {
+      font-size: 22px;
+      cursor: pointer;
+      color: #333;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      /* gap: 20px; */
+      padding: 40px;
+    }
+
+    .top-left {
+      background-color: #cce5ff;
+      padding: 20px;
+      border-top-left-radius: 10px;
+      border-bottom-left-radius: 10px;
+    }
+
+    .top-left h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .top-left p {
+      margin-bottom: 15px;
+    }
+
+    .top-left button {
+      padding: 8px 16px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .top-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #e9f2ff;
+    }
+
+    .top-center img {
+      max-width: 100%;
+      height: 100%;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+    }
+
+    .top-right {
+      margin-left: 10px;
+      background-color: #d4edda;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .bottom {
+      grid-column: span 3;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .card h4 {
+      margin: 10px 0;
+    }
+
+    .web {
+      background-color: #f8d7da;
+      color: #c82333;
+    }
+
+    .dev {
+      background-color: #fff3cd;
+      color: #856404;
+    }
+
+    .brand {
+      background-color: #e2e3f3;
+      color: #5a5ac4;
+    }
+
+    @media (max-width: 768px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+
+      .bottom {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="search-container">
+      <span class="search-icon">🔍</span>
+      <input type="text" placeholder="Search" class="search-input" />
+    </div>
+    <div class="menu-icon">☰</div>
+  </nav>
+
+  <div class="grid-container">
+    <div class="top-left">
+      <h3>Get a demo application</h3>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur exceptuer sint mollit anim id.</p>
+      <button> App Store</button>
+    </div>
+    <div class="top-center">
+      <img src="data:image/jpeg;base64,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" alt="Mobile App" />
+    </div>
+    <div class="top-right">
+      <h3>🖥 Clean Code</h3>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur exceptuer sint mollit anim id.</p>
+    </div>
+    <div class="bottom">
+      <div class="card web">
+        <h4>🖌 Web Design</h4>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur exceptuer sint mollit anim id.</p>
+      </div>
+      <div class="card dev">
+        <h4>💻 Development</h4>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur exceptuer sint mollit anim id.</p>
+      </div>
+      <div class="card brand">
+        <h4>📢 Branding</h4>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur exceptuer sint mollit anim id.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

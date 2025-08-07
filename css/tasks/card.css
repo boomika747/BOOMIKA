@@ -1,0 +1,103 @@
+body {
+  background-color: #1e3c72;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 350px;
+  height: 220px;
+  background: linear-gradient(135deg, #0078c9, #00b2d6);
+  border-radius: 15px;
+  color: white;
+  padding: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.logo {
+  font-size: 14px;
+}
+
+.logo .webster {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo .first {
+  font-size: 18px;
+}
+
+.logo .federal {
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.feather {
+  font-size: 24px;
+  transform: rotate(-15deg);
+}
+
+.chip {
+  width: 50px;
+  height: 35px;
+  background: #c0c0c0;
+  border-radius: 4px;
+  margin: 20px 0;
+}
+
+.card-number {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin: 10px 0;
+}
+
+.valid-thru {
+  font-size: 10px;
+}
+
+.valid-thru span:last-child {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cardholder {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.mastercard-logo {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 30px;
+}
+
+.mastercard-logo .circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+}
+
+.mastercard-logo .red {
+  background: red;
+  left: 0;
+  opacity: 0.8;
+}
+
+.mastercard-logo .yellow {
+  background: orange;
+  left: 15px;
+  opacity: 0.8;
+}

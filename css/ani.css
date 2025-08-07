@@ -1,0 +1,226 @@
+.demo{
+    width: 100px;
+    height:100px;
+    background-color: red;
+    animation-name: ani1;
+    animation-duration: 3s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.demo2{
+    width: 100px;
+    height:100px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    animation-name: ani2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+.demo3{
+    width: 100px;
+    height:100px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    animation-name: ani3;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    animation-direction: alternate;
+    /* animation-delay: 1s; */
+}
+.demo4{
+    width: 50px;
+    height:50px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 100%;
+    animation: ani4 3s linear infinite;
+}
+@keyframes ani1{
+    from{
+        
+         left:0%;
+          background-color: black;
+          border-radius: 0%;
+    }
+    to{
+          
+          left:100%;
+          background-color: aqua;
+          border-radius: 100%;
+
+    }
+}
+@keyframes ani2{
+    0%{
+        background-color: rgb(248, 149, 68);
+        border-radius: 0%;
+        left:0%;
+    }
+    25%{
+        background-color: rgb(245, 255, 54);
+        border-radius: 25%;
+        left: 25%;
+    }
+    50%{
+        background-color: rgb(46, 244, 109);
+        border-radius: 0%;
+        left: 50%;
+    }
+    100%{
+        background-color: rgb(252, 129, 244);
+        border-radius: 100%;
+        left: 100%;
+    }
+}
+@keyframes ani3{
+    0%{
+        background-color: rgb(255, 0, 0);
+        border-radius: 0%;
+        left:0%;
+    }
+    25%{
+        background-color: rgb(0, 26, 255);
+        border-radius: 25%;
+        left: 25%;
+    }
+    50%{
+        background-color: rgb(255, 0, 255);
+        border-radius: 50%;
+        left: 50%;
+    }
+    100%{
+        background-color: rgb(64, 255, 0);
+        border-radius: 0%;
+        left: 100%;
+    }
+}
+@keyframes ani4{
+    0%{
+       box-shadow: 0px 0px 10px 10px black;
+    }
+    25%{
+       box-shadow: 0px 0px 20px 20px black;
+    }
+    50%{
+        box-shadow: 0px 0px 30px 30px black;
+    }
+    100%{
+        box-shadow: 0px 0px 50px 50px black;
+    }
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url(https://as2.ftcdn.net/v2/jpg/05/65/11/41/1000_F_565114110_DTdwtFwhGdNoG70vHYnydqBMtK7qOh6G.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+.background {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.85);
+  border: 4px solid #888;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.sun {
+  width: 40px;
+  height: 40px;
+  background-color: orange;
+  border-radius: 50%;
+  box-shadow: 0 0 25px 15px orange;
+  position: absolute;
+  top: 155px;
+  left: 155px;
+  z-index: 10;
+}
+.orbit {
+  position: absolute;
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  animation: rotate 20s linear infinite;
+  transform-origin: center;
+}
+
+.orbit1 {
+  width: 100px;
+  height: 100px;
+  top: 125px;
+  left: 125px;
+  animation-duration: 5s;
+}
+
+.orbit2 {
+  width: 150px;
+  height: 150px;
+  top: 100px;
+  left: 100px;
+  animation-duration: 10s;
+}
+
+.orbit3 {
+  width: 200px;
+  height: 200px;
+  top: 75px;
+  left: 75px;
+  animation-duration: 15s;
+}
+
+.orbit4 {
+  width: 250px;
+  height: 250px;
+  top: 50px;
+  left: 50px;
+  animation-duration: 20s;
+}
+
+.planet {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  background-size: cover;
+  background-position: center;
+}
+
+.planet1 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg'); /* Mercury */
+}
+
+.planet2 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg'); /* Venus */
+}
+
+.planet3 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg'); /* Earth */
+}
+
+.planet4 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg'); /* Mars */
+}
+
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RCB Themed Header</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+    }
+
+    header {
+      background-color: red;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      height: 60px;
+      border-radius: 10px;
+    }
+    .logo2 img{
+        height: 60px;
+      border-radius: 10px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    /* .home{
+        position: relative;
+    } */
+    .home div{
+        display:none;
+    }
+    .home:hover div{
+        display:block;
+    }
+    .home div:hover{
+         background-color: blue;
+    }
+
+    .about div{
+        display:none;
+    }
+     .about:hover div{
+        display:block;
+    }
+    .about div:hover{
+         background-color: blue;
+    }
+     .t div{
+        display:none;
+    }
+     .t:hover div{
+        display:block;
+    }
+    .t div:hover{
+         background-color: blue;
+    }
+      .logo2 div{
+        display:none;
+    }
+     .logo2:hover div{
+        display:block;
+    }
+    .logo2 div:hover{
+         background-color: blue;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="https://icon2.cleanpng.com/lnd/20250106/rj/a7a73946083ed132c8d43f69050de2.webp" alt="Logo">
+    </div>
+
+    <div class="navbar">
+      <ul>
+        <li class="home">Home
+          <div >Players</div>
+          <div>Top Scores</div>
+          <div>Total Centuries</div>
+          <div>Records</div>
+        </li>
+        <li class="about">About
+          <div>IPL 2025</div>
+          <div>Images</div>
+          <div>Fanbase</div>
+        </li>
+        <li class="t">Trophies
+          <div>2025 Champions</div>
+        </li>
+        <li>Details</li>
+      </ul>
+    </div>
+
+    <div class="logo2">
+    <img  src="https://images-platform.99static.com/bNjy9F0d-w__6qyv7J3k3pPsAco=/500x500/top/smart/99designs-contests-attachments/15/15833/attachment_15833631"/>
+    <i class="fa-solid fa-user"></i>
+      <div class="l2">Logout</div>
+      <div class="l2">Reset Password</div>
+      <div class="l2">Edit Profile</div>
+    </div>
+  </header>
+
+</body>
+

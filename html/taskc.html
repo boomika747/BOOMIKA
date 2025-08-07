@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pink Calculator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #1a1a1a;
+    }
+
+    .calculator {
+      background-color: #000;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px hotpink;
+      width: 320px;
+    }
+
+    .display {
+      background-color: #111;
+      color: white;
+      font-size: 40px;
+      text-align: right;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      height: 60px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 20px;
+      font-size: 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .dark {
+      background-color: #8B005D; /* Dark Pink */
+      color: white;
+    }
+
+    .pink {
+      background-color: #FF69B4; /* Light Pink */
+      color: black;
+    }
+
+    .equal {
+      background-color: #FF69B4;
+      color: black;
+      grid-column: span 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <div class="display" id="display">0</div>
+    <div class="buttons">
+      <button class="btn pink">AC</button>
+      <button class="btn pink">DEL</button>
+      <button class="btn pink">%</button>
+      <button class="btn pink">+</button>
+
+      <button class="btn dark">7</button>
+      <button class="btn dark">8</button>
+      <button class="btn dark">9</button>
+      <button class="btn pink">-</button>
+
+      <button class="btn dark">4</button>
+      <button class="btn dark">5</button>
+      <button class="btn dark">6</button>
+      <button class="btn pink">×</button>
+
+      <button class="btn dark">3</button>
+      <button class="btn dark">2</button>
+      <button class="btn dark">1</button>
+      <button class="btn pink">÷</button>
+
+      <button class="btn dark">0</button>
+      <button class="btn dark">.</button>
+      <button class="btn equal">=</button>
+    </div>
+  </div>
+</body>
+</html>
+

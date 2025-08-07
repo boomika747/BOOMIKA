@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3x3 Grid with Randomized Red Boxes</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f5f5f5;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 120px);
+      grid-template-rows: repeat(3, 120px);
+      border: 2px solid black;
+    }
+
+    /* .grid-cell {
+      border: 1px solid rgb(21, 0, 255);
+      display: flex;
+    } */
+
+    .grid-item {
+      background-color: rgba(255, 0, 0, 0.6);
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+    }
+
+    /* Random positions */
+    .pos-top-left {
+      align-self:left;
+      justify-self:right;
+    }
+
+    .pos-center {
+      align-self: center;
+      justify-self: center;
+    }
+
+    .pos-bottom-right {
+      align-self: end;
+      justify-self: end;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <div class="grid-cell"><div class="grid-item pos-top-left"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-center"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-bottom-right"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-bottom-right"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-center"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-top-left"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-center"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-top-left"></div></div>
+    <div class="grid-cell"><div class="grid-item pos-bottom-right"></div></div>
+  </div>
+</body>
+</html>
+

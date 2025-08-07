@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Reservation Form</title>
+</head>
+<body>
+    <h2>Travel reservation form</h2>
+    <b><p>* denotes mandatory</p></b>
+
+    <form>
+        Full name*:
+        <input type="text" placeholder="FirstName LastName"><br><br>
+
+        Email address*:
+        <input type="email"  placeholder="EMAIL_ADDRESS"><br><br>
+
+        Select Tour Package*:
+        <select name="tour">
+            <option value="goa">Goa</option>
+            <option value="manali">Manali</option>
+            <option value="kerala">Kerala</option>
+            <option value="ladakh">Ladakh</option>
+        </select><br><br>
+
+        Arrival date*:
+        <input type="date"><br><br>
+
+        Number of persons*:
+        <input type="number"><br><br>
+
+        What would you want to avail?*
+        <input type="checkbox"> Boarding<br>
+        <input type="checkbox"> Fooding<br>
+        <input type="checkbox"> Sight seeing<br><br>
+
+        Discount Coupon code:
+        <input type="text" name="coupon"><br><br>
+
+        Terms and conditions*
+        <input type="radio" name="terms" value="agree"> I agree
+        <input type="radio" name="terms" value="disagree"> I disagree<br><br>
+
+        <input type="submit" value="Complete reservation">
+    </form>
+</body>
+</html>

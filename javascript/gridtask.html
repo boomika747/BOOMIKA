@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movable Circle Table</title>
+  <style>
+    body {
+      background-color: pink;
+      font-family: sans-serif;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    td {
+      background-color: plum;
+      width: 100px;
+      height: 60px;
+      border: 1px solid black;
+      text-align: center;
+      vertical-align: middle;
+      font-size: 20px;
+    }
+
+    .circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid black;
+      background-color: black;
+      display: inline-block;
+    }
+
+    input {
+      margin: 5px;
+    }
+
+    button {
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <input type="number" placeholder="rows" id="r"/>
+  <input type="number" placeholder="columns" id="c"/>
+  <button onclick="fun()">Get Table</button>
+  <br/>
+  <button onclick="move('up')">Up</button>
+  <button onclick="move('down')">Down</button>
+  <button onclick="move('left')">Left</button>
+  <button onclick="move('right')">Right</button>
+
+  <script>
+    let currentRow = 0;
+    let currentCol = 0;
+    let totalRows = 0;
+    let totalCols = 0;
+    let circle;
+    let table;
+
+    function fun() {
+      currentRow = 0;
+      currentCol = 0;
+      totalRows = parseInt(document.getElementById("r").value);
+      totalCols = parseInt(document.getElementById("c").value);
+
+      table = document.createElement("table");
+
+      for (let i = 0; i < totalRows; i++) {
+        const tr = document.createElement("tr");
+        for (let j = 0; j < totalCols; j++) {
+          const td = document.createElement("td");
+          tr.appendChild(td);
+        }
+        table.appendChild(tr);
+      }
+
+      document.body.appendChild(table);
+
+      // Create and place the circle in the starting cell (0, 0)
+      circle = document.createElement("div");
+      circle.className = "circle";
+      table.rows[0].cells[0].appendChild(circle);
+    }
+
+    function move(direction) {
+      if (!table || !circle) return;
+
+      // Remove circle from current cell
+      table.rows[currentRow].cells[currentCol].innerHTML = "";
+
+      // Update position
+      if (direction === "up" && currentRow > 0) currentRow--;
+      if (direction === "down" && currentRow < totalRows - 1) currentRow++;
+      if (direction === "left" && currentCol > 0) currentCol--;
+      if (direction === "right" && currentCol < totalCols - 1) currentCol++;
+
+      // Add circle to new cell
+      table.rows[currentRow].cells[currentCol].appendChild(circle);
+    }
+  </script>
+</body>
+</html>
+
